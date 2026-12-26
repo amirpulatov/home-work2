@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Popins', sans-serif;
+    background-color: #f4f5e9;
+    color: #002265;
+}
+.main{
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 60px;
+}
+.box1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo p{
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+.box1-menu{
+    display: flex;
+    gap: 50px;
+}
+.box1-menu p{
+    font-size: 18px;
+    cursor: pointer;
+}
+.box1-btn button{
+    background-color: #608AF5;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 16px;
+    display: flex;
+    cursor: pointer;
+}
+button:hover{
+    background-color: white;
+    color: #608AF5;
+    border: 1px solid #608AF5;
+}
+.box2{
+    margin-top: 120px;
+    gap: 40px;
+    display: flex;
+    align-items: center;
+}
+.box2-left{
+    max-width: 560px;
+}
+.box2-title{
+    color:#002265;
+    font-weight: 600;
+}
+.hi{
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+.title{
+    font-size: 50px;
+    line-height: 1.1;
+}
+.box2-text{
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 430px;
+}
+.box2-img img{
+    width: 450px;
+    height: auto;
+    display: block;
+}
